@@ -1,166 +1,60 @@
 <div align="center">
 
-```
-██╗  ██╗ █████╗ ██████╗ ██╗ ██████╗ ███╗   ███╗    ██╗███╗   ██╗ ██████╗ ██╗     ███████╗
-██║  ██║██╔══██╗██╔══██╗██║██╔═══██╗████╗ ████║    ██║████╗  ██║██╔════╝ ██║     ██╔════╝
-███████║███████║██████╔╝██║██║   ██║██╔████╔██║    ██║██╔██╗ ██║██║  ███╗██║     █████╗  
-██╔══██║██╔══██║██╔══██╗██║██║   ██║██║╚██╔╝██║    ██║██║╚██╗██║██║   ██║██║     ██╔══╝  
-██║  ██║██║  ██║██║  ██║██║╚██████╔╝██║ ╚═╝ ██║    ██║██║ ╚████║╚██████╔╝███████╗███████╗
-╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝ ╚═════╝ ╚═╝     ╚═╝    ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚══════╝╚══════╝
-```
+<img src="./assets/hero.svg?v=2" alt="Hariom Ingle — your friendly neighbourhood developer" width="100%"/>
+
+<a href="https://harryingle.in"><img src="https://img.shields.io/badge/harryingle.in-ff1f3d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/hariom-ingle-3b943b258/"><img src="https://img.shields.io/badge/LinkedIn-2a5bff?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:harryingle00@gmail.com"><img src="https://img.shields.io/badge/Email-0d0b16?style=for-the-badge&logo=gmail&logoColor=ff1f3d" alt="Email"/></a>
+
+<img src="./assets/divider.svg" width="100%"/>
+
+<img src="./assets/about.svg?v=2" alt="Spider-sense: about me" width="100%"/>
+
+<img src="./assets/divider.svg" width="100%"/>
+
+<img src="./assets/research.svg?v=2" alt="Multiverse files: research papers" width="100%"/>
+
+<img src="./assets/divider.svg" width="100%"/>
+
+<img src="./assets/stack.svg?v=2" alt="Web-shooter arsenal: tech stack" width="100%"/>
+
+<img src="./assets/divider.svg" width="100%"/>
 
 </div>
 
-<div align="center">
+## 🕸️ Missions Completed
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=800&color=00D9FF&center=true&vCenter=true&multiline=true&width=700&height=100&lines=Building+systems+that+understand+language+%F0%9F%A7%A0;Final+Year+%40+PICT+%C2%B7+NLP+Researcher+%40+L3Cube+Pune;LeetCode+Knight+%F0%9F%8F%86+%C2%B7+1850%2B+Rating+%C2%B7+3+Research+Papers)](https://git.io/typing-svg)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/harryingle.in-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=00D9FF)](https://harryingle.in)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hariom-ingle-3b943b258/)&nbsp;
-[![GitHub](https://img.shields.io/badge/@Harry9021-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Harry9021)&nbsp;
-[![Email](https://img.shields.io/badge/harryingle00@gmail.com-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harryingle00@gmail.com)
-
-</div>
-
-<br/>
-
----
-
-## `$ whoami`
-
-```python
-class HariomIngle:
-    def __init__(self):
-        self.role       = "Final Year B.E. IT · PICT Pune · CGPA 8.42"
-        self.research   = "NLP Researcher @ L3Cube Pune NLP Lab"
-        self.interests  = ["Low-resource NLP", "Multilingual AI", "Systems Engineering"]
-        self.languages  = ["Marathi", "English", "Go", "Python", "TypeScript", "C++"]
-        self.currently  = "Fine-tuning BERT for Marathi POS tagging + writing paper #3"
-        self.fun_fact   = "Knight on LeetCode before graduating. No cap. 🏆"
-
-    def __repr__(self):
-        return "A builder who cares about how language models think."
-```
-
----
-
-## `$ cat research_papers.txt`
-
-> 🔬 **Research focus:** Making NLP work for low-resource Indian languages — specifically **Marathi**
-> — at [L3Cube Pune NLP Lab](https://l3cube-pune.github.io/).
-
-<br/>
-
-| # | Paper | Status |
-|---|-------|--------|
-| **01** | **LLM vs. BERT for Marathi Named Entity Recognition** — Comparative benchmarking of large language models against BERT-family models on NER in a low-resource multilingual setting | `Authored` |
-| **02** | **Long-Range NER using Sliding Window Attention** — Extending contextual entity detection to long paragraphs where standard transformers lose context | `Authored` |
-| **03** | **POS Tagging Dataset Creation with BERT Fine-Tuning** — Building a Marathi POS benchmark from scratch, including annotation pipeline and model evaluation | `Authored` |
-
----
-
-## `$ ls -la projects/`
-
-### ⚙️ Lightweight Rule Engine · `Go · React · SQLite · gopsutil`
-
-> Real-time automation engine that watches **live CPU/RAM metrics** and fires user-defined rules. Built a Go backend with SQLite persistence and a React + Tailwind UI for rule management and threshold visualization. Clean separation between the event-loop engine and the frontend — everything feels instant.
-
-📦 [`github.com/Harry9021/lightweight-rule-engine`](https://github.com/Harry9021/lightweight-rule-engine)
-
----
-
-### 💆 Skincare Recommendation System · `Flask · scikit-learn · React · Google OAuth`
-
-> **KNN model** trained on 225 products across 6 categories (cleanser, moisturizer, sunscreen, etc.) — **82% accuracy**. Takes skin type + up to 3 concerns → returns top-10 product suggestions via REST API. Includes Google OAuth, responsive frontend, and a product dataset I cleaned from scratch.
-
-📦 [`github.com/Harry9021/skin-care-recommender`](https://github.com/Harry9021/skin-care-recommender)
-
----
-
-### 🎙️ Speech Emotion Recognition · `PyTorch · Flask · Vite · React`
-
-> CNN pipeline on **Mel spectrograms**, achieving **78%+ accuracy** on RAVDESS (8 emotion classes). Flask API handles inference with sub-2s latency. Built because I wanted to see if audio alone could tell a story — turns out it really can.
-
-📦 [`github.com/Harry9021/Speech-Emotion-Recognition`](https://github.com/Harry9021/Speech-Emotion-Recognition)
-
----
-
-### 🔍 Lost & Found Platform · `React · Node.js · Express · MongoDB`
-
-> Web platform for reporting and locating lost items with JWT authentication, real-time search, and a clean responsive UI. Surprisingly satisfying problem space.
-
-📦 [`github.com/Harry9021/LF-project`](https://github.com/Harry9021/LF-project)
-
----
-
-## `$ cat stack.json`
-
-```json
-{
-  "languages":  ["Go", "Python", "TypeScript", "JavaScript", "C++"],
-  "frontend":   ["React", "Next.js", "Redux Toolkit", "Tailwind CSS", "Vite"],
-  "backend":    ["Node.js", "Express.js", "Flask"],
-  "ml_nlp":     ["PyTorch", "HuggingFace Transformers", "scikit-learn", "Pandas", "NumPy"],
-  "databases":  ["PostgreSQL", "MongoDB", "MySQL", "SQLite"],
-  "infra":      ["AWS", "Docker", "NGINX"],
-  "currently_learning": ["LLM fine-tuning pipelines", "Go concurrency patterns", "RAG systems"]
-}
-```
-
----
-
-## `$ cat achievements.log`
-
-```
-[2024] 🏆  LeetCode Knight Badge ............. Rating: 1850+
-[2024] ⚔️   Codeforces ........................ Rating: 1200+
-[2024] 💻  150+ problems ..................... LeetCode · Codeforces · CodeChef · NeetCode
-[2024] 🥇  Pulzion (PICT Flagship Fest) ...... Ranked 32nd
-[2024] 🚀  Smart India Hackathon ............. Top 25 teams selected at college
-[2022-26] 📚  Research papers authored ........ 3 (Marathi NLP @ L3Cube)
-```
-
----
-
-## `$ git log --stat`
+<table>
+<tr><th>Mission</th><th>Intel</th><th>Gear</th></tr>
+<tr><td><a href="https://github.com/Harry9021/lightweight-rule-engine"><b>Lightweight Rule Engine</b></a></td><td>Real-time automation engine that watches live CPU/RAM metrics and fires user-defined rules</td><td><code>Go</code> <code>React</code> <code>SQLite</code></td></tr>
+<tr><td><a href="https://github.com/Harry9021/skin-care-recommender"><b>Skincare Recommender</b></a></td><td>KNN over 225 products, 82% accuracy — skin type + concerns → top-10 picks</td><td><code>Flask</code> <code>scikit-learn</code> <code>React</code></td></tr>
+<tr><td><a href="https://github.com/Harry9021/Speech-Emotion-Recognition"><b>Speech Emotion Recognition</b></a></td><td>CNN on Mel spectrograms, 78%+ on RAVDESS (8 emotions), sub-2s inference</td><td><code>PyTorch</code> <code>Flask</code> <code>React</code></td></tr>
+<tr><td><a href="https://github.com/Harry9021/LF-project"><b>Lost &amp; Found</b></a></td><td>Report and locate lost items — JWT auth, real-time search</td><td><code>React</code> <code>Node.js</code> <code>MongoDB</code></td></tr>
+</table>
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Harry9021&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00D9FF&icon_color=00D9FF&text_color=8b949e&ring_color=00D9FF" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harry9021&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00D9FF&text_color=8b949e" />
+<img src="./assets/divider.svg" width="100%"/>
 
-<br/><br/>
+<img src="./assets/daily-web.svg?v=2" alt="The Daily Web: achievements" width="100%"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Harry9021&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideNums=8b949e&sideLabels=8b949e&dates=8b949e"/>
+<img src="./assets/divider.svg" width="100%"/>
 
-<br/><br/>
+### 🌃 The city I swing through
 
-[![Harry9021's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Harry9021&theme=react-dark&bg_color=0d1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true)](https://github.com/Harry9021)
+*Every commit raises another building — rebuilt automatically every day.*
 
-</div>
+<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution city" width="100%"/>
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Harry9021&show_icons=true&hide_border=true&bg_color=050508&title_color=ff1f3d&icon_color=22e4ff&text_color=f3ede2&ring_color=ff1f3d" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harry9021&layout=compact&hide_border=true&bg_color=050508&title_color=ff1f3d&text_color=f3ede2" alt="Top languages"/>
 
-## `$ ping hariom --open-to`
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Harry9021&hide_border=true&background=050508&ring=ff1f3d&fire=ff1f3d&currStreakLabel=22e4ff&sideNums=f3ede2&sideLabels=8b949e&dates=8b949e&stroke=2a5bff" alt="Streak"/>
 
-```
-PING hariom (0.0.0.0): collaborations, open-source, research
+<img src="./assets/connect.svg?v=2" alt="Spider-signal: let's connect" width="100%"/>
 
-64 bytes: open-source NLP projects ................ seq=1 TTL=64 time=<1ms
-64 bytes: building full-stack ML products ......... seq=2 TTL=64 time=<1ms  
-64 bytes: low-resource language research .......... seq=3 TTL=64 time=<1ms
-64 bytes: competitive programming discussions ...... seq=4 TTL=64 time=<1ms
+<img src="https://komarev.com/ghpvc/?username=Harry9021&color=ff1f3d&style=for-the-badge&label=VISITORS" alt="Profile views"/>
 
---- connection stats ---
-harryingle00@gmail.com · linkedin/hariom-ingle · harryingle.in
-```
+<sub>With great code comes great responsibility · Earth-9021 🕷️</sub>
 
-<div align="center">
-<sub>Made with ☕ + curiosity in Pune, India · Updated June 2025</sub>
 </div>
